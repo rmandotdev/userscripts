@@ -22,6 +22,6 @@
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0",
     "typescript": "7.1.2",
-    "wrangler": "4.156.0"
+    "wrangler": "4.176.0"
   }
 }
