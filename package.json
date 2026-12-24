@@ -16,7 +16,7 @@
   "devDependencies": {
     "@gameroman/config": "0.3.0",
     "@infinite-craft/dom-types": "0.0.4",
-    "@types/bun": "1.4.4",
+    "@types/bun": "1.5.0",
     "@violentmonkey/types": "0.3.4",
     "oxfmt": "0.84.0",
     "oxlint": "1.99.0",
